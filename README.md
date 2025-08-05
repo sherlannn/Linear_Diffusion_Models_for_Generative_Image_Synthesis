@@ -2,7 +2,7 @@
 
 ## Description
 
-This project implements and extends a **Linear Diffusion Model (LDM)** for generative image modeling, developed as part of a coursework assignment in the G21 course.
+This project implements and extends a **Linear Diffusion Model (LDM)** for generative image modeling, developed as part of a coursework assignment .
 
 Unlike standard diffusion models that rely heavily on deep neural networks, this model leverages **classical machine learning techniques**:
 
